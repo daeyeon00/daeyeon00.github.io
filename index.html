@@ -96,6 +96,23 @@ a{color:#111111}a:hover{color:#555555}
           <div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">&chi;<sup>(3)</sup></span><span class="chip">FWM</span><span class="chip">frequency comb</span></div>
         </article>
       </div>
+
+      <!-- FEATURED RESULT: ALL-OPTICAL POLING -->
+      <div id="aop" style="display: flex; flex-direction: column; gap: 24px; padding-top: 16px">
+        <div style="display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center">
+          <video id="aop-video" src="aop_ring_shg.mp4" poster="aop_ring_shg_poster.jpg" muted loop playsinline controls preload="metadata" width="1344" height="1024" aria-label="Second-harmonic light building up around a SiN microring during all-optical poling" style="flex: 1 1 340px; width: 100%; max-width: 540px; height: auto; aspect-ratio: 1344 / 1024; display: block; background: #000000"></video>
+          <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+            <p class="label">Featured result</p>
+            <h3 style="margin: 0; font-size: 22px; line-height: 1.3">All-optical poling in a SiN microring</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6">Second-harmonic light (~775 nm) grows around the ring as all-optical poling writes a &chi;<sup>(2)</sup> grating into the SiN microresonator. The video plays at 0.5&times; speed.</p>
+            <p class="muted" style="margin: 0; font-size: 14px; line-height: 1.6">Related: [J1] Cryogenic All-Optical Poling in SiN Microresonators (in preparation)</p>
+          </div>
+        </div>
+        <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+          <a href="aop_ring_shg_th.jpg" target="_blank" rel="noopener noreferrer" style="display: block"><img src="aop_ring_shg_th.jpg" alt="Optical micrograph of a SiN microring array with one ring boxed, next to camera images of that ring glowing at the second harmonic (~775 nm) and the third harmonic (~517 nm)" loading="lazy" width="2400" height="1066" style="width: 100%; height: auto; display: block; background: #000000"></a>
+          <figcaption class="muted" style="font-size: 14px; line-height: 1.6">Left: optical micrograph of the SiN microring array; the boxed ring is the one imaged. Right: camera images of that ring at the second harmonic (~775 nm, top) and third harmonic (~517 nm, bottom), 100 ms exposure. Click to enlarge.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <!-- PUBLICATIONS -->
@@ -156,9 +173,9 @@ a{color:#111111}a:hover{color:#555555}
       <div style="display: flex; flex-direction: column; gap: 8px">
         <div class="row"><span class="date">2025</span><span class="body">Government-Funded Scholarship, KAIST</span></div>
         <div class="row"><span class="date">2023</span><span class="body">Work-Study Scholarship, SNU</span></div>
-        <div class="row"><span class="date">2022</span><span class="body">Grand Prize, The 8th Army Startup Competition</span></div>
+        <div class="row"><span class="date">2022</span><span class="body">Excellence Award (2nd Place), The 8th Army Startup Competition</span></div>
         <div class="row"><span class="date">2021</span><span class="body">Merit-Based Scholarship, SNU</span></div>
-        <div class="row"><span class="date">2020</span><span class="body">Bronze Medal, Korean Contest of Mathematics for University Students</span></div>
+        <div class="row"><span class="date">2020</span><span class="body">Bronze Medal, 39th Korean Contest of Mathematics for University Students</span></div>
       </div>
 
       <h3 style="margin: 8px 0 0; font-size: 16px">Research Experience</h3>
@@ -214,8 +231,8 @@ a{color:#111111}a:hover{color:#555555}
       <article style="display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: flex-start">
         <img src="army.jpg" alt="Award ceremony of the 8th Republic of Korea Army Startup Competition" style="flex: 0 0 auto; width: 300px; min-width: 0; max-width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block">
         <div style="flex: 999 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="margin: 0; font-size: 18px; line-height: 1.35">Grand Prize, The 8th Republic of Korea Army Startup Competition</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6">Proposed an eco-friendly 3D printer filament and won the Grand Prize among 507 teams (1,666 participants).</p>
+          <h3 style="margin: 0; font-size: 18px; line-height: 1.35">Excellence Award (2nd Place), The 8th Republic of Korea Army Startup Competition</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6">Proposed an eco-friendly 3D printer filament and won the Excellence Award (2nd place) among 507 teams (1,666 participants).</p>
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; padding-top: 2px">
             <span style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 11px; background: #111111; color: #ffffff; font-weight: 600"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M8 9h5"></path><path d="M8 13h5"></path></svg>Featured in The Korea Economic Daily</span>
             <a href="https://www.hankyung.com/article/2022111771701" target="_blank" rel="noopener noreferrer">Article 1 ↗</a>
@@ -263,6 +280,18 @@ a{color:#111111}a:hover{color:#555555}
   window.addEventListener('resize', fit);
   window.addEventListener('load', fit);
   fit();
+})();
+(function () {
+  // Play the poling video only while it is on screen (it starts from the beginning the first time it appears).
+  var v = document.getElementById('aop-video');
+  if (!v || !window.IntersectionObserver) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+    });
+  }, { threshold: 0.4 }).observe(v);
 })();
 </script>
 </body>
