@@ -42,6 +42,8 @@ a{color:#111111}a:hover{color:#555555}
 .mrow figure,.mfull{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
 .mrow img,.mrow video{width:100%;height:auto;display:block}
 .proj figcaption{font-size:13.5px;line-height:1.55;color:#666666}
+p,li{text-wrap:pretty}
+h1,h2,h3,figcaption{text-wrap:balance}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .steps li{display:flex;gap:12px;padding:8px 14px;border-left:3px solid #e6e6e6;color:#9a9a9a;font-size:14.5px;line-height:1.6;cursor:pointer;transition:color .35s,border-color .35s}
 .steps li.on{border-left-color:#111111;color:#111111}
@@ -101,7 +103,7 @@ a{color:#111111}a:hover{color:#555555}
         <p class="muted" style="margin: 0; font-size: 15px; max-width: 680px">Integrated photonics for scalable quantum computing.</p>
       </div>
       <div class="proj">
-        <div style="display: flex; flex-direction: column; gap: 10px; max-width: 760px">
+        <div style="display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-size: 22px; line-height: 1.3">All-optical poling in SiN microresonators</h3>
           <p style="margin: 0; font-size: 15.5px; line-height: 1.65">All-optical poling uses light alone to write a &chi;<sup>(2)</sup> grating into a silicon nitride microring, turning a &chi;<sup>(3)</sup> platform into a source of second-harmonic light. I study how the poling dynamics and the saturated &chi;<sup>(2)</sup> change as the device is cooled to cryogenic temperatures.</p>
           <div class="chips" style="margin-top: 2px"><span class="chip">SiN microring</span><span class="chip">all-optical poling</span><span class="chip">SHG / THG</span><span class="chip">cryogenic</span></div>
@@ -110,17 +112,17 @@ a{color:#111111}a:hover{color:#555555}
         <div class="mrow">
           <figure style="flex: 150 1 0">
             <img src="integrated_photonics.jpg" alt="Ligentec SiN chip during fiber-to-chip coupling" loading="lazy" width="1600" height="1000" style="aspect-ratio: 3 / 2; object-fit: cover; background: #05070c">
-            <figcaption>Ligentec SiN chip during fiber-to-chip coupling.</figcaption>
+            <figcaption>Ligentec SiN chip during fiber&#8209;to&#8209;chip coupling.</figcaption>
           </figure>
           <figure style="flex: 225 1 0">
             <a href="aop_ring_shg_th.jpg" target="_blank" rel="noopener noreferrer" style="display: block"><img src="aop_ring_shg_th.jpg" alt="Optical microscope images of a SiN microring array with one ring boxed, and of that ring emitting second-harmonic (~775 nm) and third-harmonic (~517 nm) light" loading="lazy" width="2400" height="1066" style="aspect-ratio: 2400 / 1066; background: #000000"></a>
-            <figcaption>Optical microscope images: SiN microring array (left), and second-harmonic (~775 nm) and third-harmonic (~517 nm) emission from the boxed ring (right).</figcaption>
+            <figcaption>Optical microscope images: SiN microring array (left), and second&#8209;harmonic (~775 nm) and third&#8209;harmonic (~517 nm) emission from the boxed ring (right).</figcaption>
           </figure>
         </div>
         <div class="mrow">
           <figure style="flex: 1 1 0">
             <video id="aop-video" src="aop_ring_shg.mp4?v=3" poster="aop_ring_shg_poster.jpg?v=2" muted loop playsinline controls preload="metadata" width="1024" height="1024" aria-label="Camera video: second-harmonic light building up around a SiN microring during all-optical poling" style="aspect-ratio: 1 / 1; background: #000000"></video>
-            <figcaption>Camera: second-harmonic light (~775 nm) building up during poling (0.5&times; speed).</figcaption>
+            <figcaption>Camera: second&#8209;harmonic light (~775 nm) building up during poling (0.5&times; speed).</figcaption>
           </figure>
           <figure style="flex: 1 1 0">
             <video id="aop-anim" src="aop_mechanism.mp4?v=1" poster="aop_mechanism_poster.jpg?v=1" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the camera video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
