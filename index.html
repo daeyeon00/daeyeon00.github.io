@@ -37,6 +37,8 @@ a{color:#111111}a:hover{color:#555555}
 .frame .fit{object-fit:contain}
 .frame .fill{object-fit:cover}
 .cols2{columns:2;column-gap:40px}
+.xp{margin:8px 0 0;padding-left:18px;color:#555555;font-size:14.5px;line-height:1.65}
+.xp li+li{margin-top:2px}
 @media (max-width:760px){.rbody{padding:18px 16px 20px}.rgrid,.sgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}.pair{grid-template-columns:1fr}.cols2{columns:1}}
 </style>
 </head>
@@ -200,9 +202,24 @@ a{color:#111111}a:hover{color:#555555}
 
       <h3 style="margin: 8px 0 0; font-size: 16px">Research Experience</h3>
       <div style="display: flex; flex-direction: column; gap: 16px">
-        <div class="row"><span class="date">Feb 2025 – present</span><span class="body"><strong>Graduate Research Assistant</strong>, Quantum Semiconductor Photonic INtegration Lab (Q-SPIN), KAIST/SNU<br><span class="muted">Cryogenic all-optical poling in SiN microresonators, squeezed-light source (SiN SFWM), 4 K measurement setup, 4 K PL of hBN defects, 2D material integration, LN OPA (with Delta Electronics), two PIC tape-outs</span></span></div>
-        <div class="row"><span class="date">Jul 2026</span><span class="body"><strong>Visiting Researcher</strong>, Laser Lab, University of Auckland, New Zealand (Prof. Stuart Murdoch)<br><span class="muted">Frequency-comb measurements, Raman lasing, critical-coupling characterization; on-chip squeezed-light collaboration</span></span></div>
-        <div class="row"><span class="date">Jun 2023 – Sep 2023</span><span class="body"><strong>Undergraduate Research Intern</strong>, Nano Energy Transport and Engineering Lab, SNU (Prof. Taeyong Kim)<br><span class="muted">DFT thermal conductivity and phonon lifetime of Si; built a TDTR setup</span></span></div>
+        <div class="row"><span class="date">Feb 2025 – present</span><div class="body"><strong>Graduate Research Assistant</strong><br>Quantum Semiconductor Photonic INtegration (Q-SPIN) Lab, KAIST <span class="muted">· Prof. Donguk Nam</span>
+          <ul class="xp">
+            <li>Conducted cryogenic PIC measurements and all-optical poling experiments in SiN microresonators; built a 4 K measurement setup [J1]</li>
+            <li>Designed SiN photonic chips for two tape-outs</li>
+            <li>Characterized hBN defects with 4 K photoluminescence spectroscopy [J2]</li>
+            <li>Built a setup for 2D-material transfer and integration [J3]</li>
+            <li>Simulated a lithium niobate optical phased array for chip-scale LiDAR (with Delta Electronics)</li>
+          </ul></div></div>
+        <div class="row"><span class="date">Jul 2026</span><div class="body"><strong>Visiting Researcher</strong><br>Laser Lab, University of Auckland, New Zealand <span class="muted">· Prof. Stuart Murdoch</span>
+          <ul class="xp">
+            <li>Characterized frequency combs, Raman lasing, and critical coupling in integrated photonic devices</li>
+            <li>Collaborated on an on-chip squeezed-light source</li>
+          </ul></div></div>
+        <div class="row"><span class="date">Jun 2023 – Sep 2023</span><div class="body"><strong>Undergraduate Research Intern</strong><br>Nano Energy Transport and Engineering Lab, SNU <span class="muted">· Prof. Taeyong Kim</span>
+          <ul class="xp">
+            <li>Computed the thermal conductivity and phonon lifetime of silicon with density functional theory (DFT)</li>
+            <li>Built a time-domain thermoreflectance (TDTR) setup for thermal-property measurement</li>
+          </ul></div></div>
       </div>
 
       <h3 style="margin: 8px 0 0; font-size: 16px">Teaching &amp; Service</h3>
@@ -227,7 +244,6 @@ a{color:#111111}a:hover{color:#555555}
               <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" width="1700" height="796" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
-              <li>3D FDTD: ring&ndash;bus coupling</li>
               <li>Lumerical</li>
               <li>gdsfactory, KLayout</li>
             </ul>
@@ -235,16 +251,14 @@ a{color:#111111}a:hover{color:#555555}
         </article>
         <article class="rcard" style="grid-column: 1 / -1">
           <div class="rbody" style="gap: 16px">
-            <h3 style="margin: 0; font-size: 19px">Cryogenic Optical Experiment</h3>
+            <h3 style="margin: 0; font-size: 19px">Optical Experiment</h3>
             <div class="pair">
               <figure class="frame" style="aspect-ratio: 3 / 2"><img src="lab_photo.jpg" alt="Daeyeon Kim aligning free-space optics on an optical table" loading="lazy" width="1200" height="960" class="fill" style="object-position: 50% 30%"></figure>
               <figure class="frame" style="aspect-ratio: 3 / 2"><img src="nonlinear_photonics.jpg" alt="Optical spectrum of four-wave-mixing comb lines around a 1550 nm pump" loading="lazy" width="2148" height="1343" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
               <li>4 K cryogenic optical measurement</li>
-              <li>Squeezed-light / intensity-noise measurement</li>
               <li>Frequency comb, critical coupling</li>
-              <li>TDTR</li>
             </ul>
           </div>
         </article>
