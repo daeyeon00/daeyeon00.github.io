@@ -42,14 +42,15 @@ a{color:#111111}a:hover{color:#555555}
 .mrow figure,.mfull{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
 .mrow img,.mrow video{width:100%;height:auto;display:block}
 .proj figcaption{font-size:13.5px;line-height:1.55;color:#666666}
-.phead{display:flex;gap:24px 36px;align-items:center}
-.ptext{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px}
-.pphoto{flex:0 0 380px;margin:0;display:flex;flex-direction:column;gap:8px}
-.pphoto img{width:100%;height:auto;display:block}
+.phead{display:flex;gap:24px 36px;align-items:stretch}
+.ptext{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:12px}
+.ptext .chips{margin-top:auto;padding-top:0}
+.pphoto{flex:0 0 336px;margin:0;display:flex;flex-direction:column;gap:8px}
+.pphoto img{width:100%;flex:1 1 0;min-height:210px;height:auto;object-fit:cover;display:block}
 .mfull img{width:100%;height:auto;display:block}
 .alegend{display:none}
 @media (max-width:760px){.alegend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;line-height:1.4;color:#444444}.alegend>span{display:inline-flex;align-items:center;gap:6px}}
-@media (max-width:900px){.phead{flex-direction:column;align-items:stretch}.pphoto{flex:none;width:100%}}
+@media (max-width:900px){.phead{flex-direction:column;align-items:stretch}.pphoto{flex:none;width:100%}.pphoto img{flex:none;aspect-ratio:3/2;min-height:0}}
 p,li{text-wrap:pretty}
 .pgroup{display:flex;flex-direction:column;gap:0;margin-top:8px}
 .pgroup h3{margin:0;padding-bottom:10px;border-bottom:1.5px solid #111111;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
@@ -102,7 +103,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
           <p style="margin: 0; font-size: 17px">M.S. Student, KAIST</p>
           <a href="mailto:daeyeon@kaist.ac.kr" style="display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: 2px; font-size: 15px; line-height: 1.4; text-decoration: none"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><span style="text-decoration: underline">daeyeon@kaist.ac.kr</span></a>
         </div>
-        <p style="margin: 0; font-size: 16px; line-height: 1.65; max-width: 660px">I am an M.S. student in the <a href="https://www.donguknam.com/" target="_blank" rel="noopener noreferrer">Quantum Semiconductor Photonic INtegration Lab (Q-SPIN)</a> at KAIST, advised by Prof. Donguk Nam. My research focuses on integrated photonics for scalable quantum computing.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.65">I am an M.S. student in the <a href="https://www.donguknam.com/" target="_blank" rel="noopener noreferrer">Quantum Semiconductor Photonic INtegration Lab (Q&#8209;SPIN)</a> at KAIST, advised by Prof. Donguk Nam. My research focuses on integrated photonics for scalable quantum computing.</p>
         <p style="margin: 0; font-size: 15px; line-height: 1.6"><strong>I am currently seeking Ph.D. opportunities starting in Fall 2027.</strong></p>
         <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 4px">
           <a class="pill" href="CV_DK.pdf" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M9 13h6"></path><path d="M9 17h6"></path></svg>CV</a>
@@ -122,12 +123,12 @@ h1,h2,h3,figcaption{text-wrap:balance}
         <div class="phead">
           <div class="ptext">
             <h3 style="margin: 0; font-size: 22px; line-height: 1.3">All-optical poling in SiN microresonators</h3>
-            <p style="margin: 0; font-size: 15.5px; line-height: 1.65">All-optical poling writes a &chi;<sup>(2)</sup> grating into a silicon nitride microring, a material with no intrinsic &chi;<sup>(2)</sup>. I am now investigating the poling dynamics at cryogenic temperatures.</p>
-            <div class="chips" style="margin-top: 2px"><span class="chip">SiN microring</span><span class="chip">all-optical poling</span><span class="chip">SHG / THG</span><span class="chip">cryogenic</span></div>
-            <p class="muted" style="margin: 0; font-size: 14px; line-height: 1.6">Related: [J1] Cryogenic All-Optical Poling in SiN Microresonators (in preparation)</p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.65">All-optical poling writes a &chi;<sup>(2)</sup> grating into a silicon nitride microring, a material with no intrinsic&nbsp;&chi;<sup>(2)</sup>. I am now investigating the poling dynamics at cryogenic temperatures.</p>
+            <div class="chips"><span class="chip">SiN microring</span><span class="chip">all-optical poling</span><span class="chip">SHG / THG</span><span class="chip">cryogenic</span></div>
+            <p class="muted prel" style="margin: 0; font-size: 14px; line-height: 1.6">Related: [J1] Cryogenic All-Optical Poling in SiN Microresonators (in preparation)</p>
           </div>
           <figure class="pphoto">
-            <img src="integrated_photonics.jpg" alt="Ligentec SiN chip during fiber-to-chip coupling" loading="lazy" width="1600" height="1000" style="aspect-ratio: 3 / 2; object-fit: cover; background: #05070c">
+            <img src="integrated_photonics.jpg" alt="Ligentec SiN chip during fiber-to-chip coupling" loading="lazy" width="1600" height="1000" style="object-fit: cover; background: #05070c">
             <figcaption>Ligentec SiN chip during fiber&#8209;to&#8209;chip coupling.</figcaption>
           </figure>
         </div>
@@ -229,7 +230,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
 
       <h3 style="margin: 8px 0 0; font-size: 16px">Research Experience</h3>
       <div style="display: flex; flex-direction: column; gap: 16px">
-        <div class="row"><span class="date">Feb 2025 – present</span><div class="body"><strong>Graduate Research Assistant</strong><br>Quantum Semiconductor Photonic INtegration (Q-SPIN) Lab, KAIST <span class="muted">· Prof. Donguk Nam</span>
+        <div class="row"><span class="date">Feb 2025 – present</span><div class="body"><strong>Graduate Research Assistant</strong><br>Quantum Semiconductor Photonic INtegration (Q&#8209;SPIN) Lab, KAIST <span class="muted">· Prof. Donguk Nam</span>
           <ul class="xp">
             <li>Conducted cryogenic PIC measurements and all-optical poling experiments in SiN microresonators; built a 4 K measurement setup [J1]</li>
             <li>Designed SiN photonic chips for two tape-outs</li>
