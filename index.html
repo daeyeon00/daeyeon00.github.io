@@ -24,6 +24,13 @@ a{color:#111111}a:hover{color:#555555}
 .row{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;line-height:1.6}
 .date{flex:0 0 150px;color:#555555}
 .body{flex:1 1 420px;min-width:0}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.rstack{display:grid;grid-template-rows:1fr 1fr;gap:24px}
+.rcard{border:1px solid #dddddd;box-sizing:border-box;display:flex;flex-direction:column;min-width:0}
+.rbody{display:flex;flex-direction:column;gap:10px;padding:22px 24px 24px;flex:1 1 auto}
+.idx{font-size:12px;letter-spacing:0.12em;color:#888888}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+@media (max-width:760px){.rgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}}
 </style>
 </head>
 <body>
@@ -76,25 +83,31 @@ a{color:#111111}a:hover{color:#555555}
         <h2 class="h2">Research</h2>
         <p class="muted" style="margin: 0; font-size: 15px; max-width: 680px">Integrated photonics for scalable quantum computing.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-        <article style="display: flex; flex-direction: column; gap: 12px">
-          <img src="integrated_photonics.jpg" alt="Fiber edge-coupled SiN photonic chip on the measurement stage" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #05070c">
-          <h3 style="margin: 0; font-size: 19px">Integrated Photonics</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6">SiN photonic chip design and tape-out.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">SiN</span><span class="chip">PIC tape-out</span></div>
+      <div class="rgrid">
+        <article class="rcard rcard-photo">
+          <img src="integrated_photonics.jpg" alt="Fiber edge-coupled SiN photonic chip on the measurement stage" loading="lazy" width="1600" height="1000" style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #05070c">
+          <div class="rbody">
+            <span class="idx">01</span>
+            <h3 style="margin: 0; font-size: 19px">Integrated Photonics</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6">SiN photonic chip design and tape-out.</p>
+            <div class="chips"><span class="chip">SiN</span><span class="chip">PIC tape-out</span></div>
+          </div>
         </article>
-        <article style="display: flex; flex-direction: column; gap: 12px">
-          <img src="quantum_photonics.jpg" alt="Illustration of an optically written second-order nonlinear grating in a microring" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #05070c">
-          <h3 style="margin: 0; font-size: 19px">Quantum Photonics</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6">Second-harmonic generation from all-optical poling in SiN microresonators.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">all-optical poling</span><span class="chip">SHG</span></div>
-        </article>
-        <article style="display: flex; flex-direction: column; gap: 12px">
-          <img src="nonlinear_photonics.jpg" alt="Optical spectrum of four-wave-mixing comb lines around a 1550 nm pump" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #05070c">
-          <h3 style="margin: 0; font-size: 19px">Nonlinear Photonics</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.6">&chi;<sup>(3)</sup> four-wave mixing above threshold in high-Q SiN microresonators.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">&chi;<sup>(3)</sup></span><span class="chip">FWM</span><span class="chip">frequency comb</span></div>
-        </article>
+        <div class="rstack">
+          <article class="rcard rbody">
+            <span class="idx">02</span>
+            <h3 style="margin: 0; font-size: 19px">Quantum Photonics</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6">Second-harmonic generation from all-optical poling in SiN microresonators.</p>
+            <a href="#aop" style="font-size: 14px; align-self: flex-start">See featured result ↓</a>
+            <div class="chips"><span class="chip">all-optical poling</span><span class="chip">SHG</span></div>
+          </article>
+          <article class="rcard rbody">
+            <span class="idx">03</span>
+            <h3 style="margin: 0; font-size: 19px">Nonlinear Photonics</h3>
+            <p style="margin: 0; font-size: 15px; line-height: 1.6">&chi;<sup>(3)</sup> four-wave mixing above threshold in high-Q SiN microresonators.</p>
+            <div class="chips"><span class="chip">&chi;<sup>(3)</sup></span><span class="chip">FWM</span><span class="chip">frequency comb</span></div>
+          </article>
+        </div>
       </div>
 
       <!-- FEATURED RESULT: ALL-OPTICAL POLING -->
