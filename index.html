@@ -31,10 +31,13 @@ a{color:#111111}a:hover{color:#555555}
 .idx{font-size:12px;letter-spacing:0.12em;color:#888888}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
-.simfigs{display:flex;gap:16px;align-items:flex-start}
-.simfigs img{display:block;min-width:0;width:100%;height:auto}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.frame{margin:0;overflow:hidden;background:#ffffff;border:1px solid #e6e6e6;box-sizing:border-box}
+.frame img{display:block;width:100%;height:100%}
+.frame .fit{object-fit:contain}
+.frame .fill{object-fit:cover}
 .cols2{columns:2;column-gap:40px}
-@media (max-width:760px){.rgrid,.sgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}.simfigs{flex-direction:column}.simfigs img{flex:none !important}.cols2{columns:1}}
+@media (max-width:760px){.rbody{padding:18px 16px 20px}.rgrid,.sgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}.pair{grid-template-columns:1fr}.cols2{columns:1}}
 </style>
 </head>
 <body>
@@ -89,7 +92,7 @@ a{color:#111111}a:hover{color:#555555}
       </div>
       <div class="rgrid">
         <article class="rcard rcard-photo">
-          <img src="integrated_photonics.jpg" alt="Fiber edge-coupled SiN photonic chip on the measurement stage" loading="lazy" width="1600" height="1000" style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #05070c">
+          <img src="integrated_photonics.jpg" alt="Fiber edge-coupled SiN photonic chip on the measurement stage" loading="lazy" width="1600" height="1000" style="width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; background: #05070c">
           <div class="rbody">
             <span class="idx">01</span>
             <h3 style="margin: 0; font-size: 19px">Integrated Photonics</h3>
@@ -219,9 +222,9 @@ a{color:#111111}a:hover{color:#555555}
         <article class="rcard" style="grid-column: 1 / -1">
           <div class="rbody" style="gap: 16px">
             <h3 style="margin: 0; font-size: 19px">PIC Design</h3>
-            <div class="simfigs">
-              <img src="sim_fdtd_ring_bus.png" alt="3D FDTD simulation, top view: light in a bus waveguide coupling into a 50 µm-radius SiN ring across a 600 nm gap" loading="lazy" width="1400" height="534" style="flex: 262 1 0">
-              <img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" width="1700" height="796" style="flex: 214 1 0; border: 1px solid #dddddd; box-sizing: border-box">
+            <div class="pair">
+              <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="sim_fdtd_ring_bus.png?v=2" alt="3D FDTD simulation, top view: light in a bus waveguide coupling into a 50 µm-radius SiN ring across a 600 nm gap" loading="lazy" width="2655" height="1012" class="fit"></figure>
+              <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" width="1700" height="796" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
               <li>3D FDTD: ring&ndash;bus coupling</li>
@@ -233,9 +236,9 @@ a{color:#111111}a:hover{color:#555555}
         <article class="rcard" style="grid-column: 1 / -1">
           <div class="rbody" style="gap: 16px">
             <h3 style="margin: 0; font-size: 19px">Cryogenic Optical Experiment</h3>
-            <div class="simfigs">
-              <img src="lab_photo.jpg" alt="Daeyeon Kim aligning free-space optics on an optical table" loading="lazy" width="1200" height="960" style="flex: 125 1 0">
-              <img src="nonlinear_photonics.jpg" alt="Optical spectrum of four-wave-mixing comb lines around a 1550 nm pump" loading="lazy" width="2148" height="1343" style="flex: 160 1 0">
+            <div class="pair">
+              <figure class="frame" style="aspect-ratio: 3 / 2"><img src="lab_photo.jpg" alt="Daeyeon Kim aligning free-space optics on an optical table" loading="lazy" width="1200" height="960" class="fill" style="object-position: 50% 30%"></figure>
+              <figure class="frame" style="aspect-ratio: 3 / 2"><img src="nonlinear_photonics.jpg" alt="Optical spectrum of four-wave-mixing comb lines around a 1550 nm pump" loading="lazy" width="2148" height="1343" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
               <li>4 K cryogenic optical measurement</li>
