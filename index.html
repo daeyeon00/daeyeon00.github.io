@@ -30,7 +30,11 @@ a{color:#111111}a:hover{color:#555555}
 .rbody{display:flex;flex-direction:column;gap:10px;padding:22px 24px 24px;flex:1 1 auto}
 .idx{font-size:12px;letter-spacing:0.12em;color:#888888}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-@media (max-width:760px){.rgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.simfigs{display:flex;gap:16px;align-items:flex-start}
+.simfigs img{display:block;min-width:0;width:100%;height:auto}
+.cols2{columns:2;column-gap:40px}
+@media (max-width:760px){.rgrid,.sgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}.simfigs{flex-direction:column}.simfigs img{flex:none !important}.cols2{columns:1}}
 </style>
 </head>
 <body>
@@ -211,26 +215,43 @@ a{color:#111111}a:hover{color:#555555}
       <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 24px">
         <h2 class="h2">Skills</h2>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 32px">
-        <div style="display: flex; flex-direction: column; gap: 10px">
-          <h3 style="margin: 0; font-size: 17px">PIC Design</h3>
-          <figure style="margin: 0; display: flex; flex-direction: column; gap: 6px">
-            <img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" style="width: 100%; height: auto; display: block; border: 1px solid #dddddd">
-          </figure>
-          <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
-            <li>Lumerical</li>
-            <li>gdsfactory, KLayout</li>
-          </ul>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 10px">
-          <h3 style="margin: 0; font-size: 17px">Cryogenic Optical Experiment</h3>
-          <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
-            <li>4 K cryogenic optical measurement</li>
-            <li>Squeezed-light / intensity-noise measurement</li>
-            <li>Frequency comb, critical coupling</li>
-            <li>TDTR</li>
-          </ul>
-        </div>
+      <div class="sgrid">
+        <article class="rcard" style="grid-column: 1 / -1">
+          <div class="rbody" style="gap: 16px">
+            <h3 style="margin: 0; font-size: 19px">Simulation</h3>
+            <div class="simfigs">
+              <img src="sim_fdtd_ring_bus.png" alt="3D FDTD simulation, top view: light in a bus waveguide coupling into a 50 µm-radius SiN ring across a 600 nm gap" loading="lazy" width="1400" height="534" style="flex: 262 1 0">
+              <img src="sim_te00_mode.png" alt="Simulated TE00 mode profile of the SiN waveguide at 1551 nm, effective index 1.656" loading="lazy" width="1140" height="539" style="flex: 212 1 0">
+            </div>
+            <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
+              <li>3D FDTD: ring&ndash;bus coupling</li>
+              <li>Eigenmode analysis: waveguide modes, n<sub>eff</sub></li>
+              <li>Optical phased array design (LN)</li>
+              <li>DFT: thermal transport (Quantum ESPRESSO)</li>
+            </ul>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rbody" style="gap: 16px">
+            <h3 style="margin: 0; font-size: 19px">PIC Design</h3>
+            <img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" width="1700" height="796" style="width: 100%; height: auto; display: block; border: 1px solid #dddddd; box-sizing: border-box">
+            <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
+              <li>Lumerical</li>
+              <li>gdsfactory, KLayout</li>
+            </ul>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rbody" style="gap: 16px">
+            <h3 style="margin: 0; font-size: 19px">Cryogenic Optical Experiment</h3>
+            <ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
+              <li>4 K cryogenic optical measurement</li>
+              <li>Squeezed-light / intensity-noise measurement</li>
+              <li>Frequency comb, critical coupling</li>
+              <li>TDTR</li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
 
