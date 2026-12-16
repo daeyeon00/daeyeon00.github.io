@@ -42,6 +42,10 @@ a{color:#111111}a:hover{color:#555555}
 .mrow figure,.mfull{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
 .mrow img,.mrow video{width:100%;height:auto;display:block}
 .proj figcaption{font-size:13.5px;line-height:1.55;color:#666666}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.steps li{display:flex;gap:12px;padding:8px 14px;border-left:3px solid #e6e6e6;color:#9a9a9a;font-size:14.5px;line-height:1.6;cursor:pointer;transition:color .35s,border-color .35s}
+.steps li.on{border-left-color:#111111;color:#111111}
+.steps .n{font-weight:700;min-width:14px}
 .xp{margin:8px 0 0;padding-left:18px;color:#555555;font-size:14.5px;line-height:1.65}
 .xp li+li{margin-top:2px}
 @media (max-width:760px){.mrow{flex-direction:column}.mrow figure{flex:none !important;width:100%}.rbody{padding:18px 16px 20px}.rgrid,.sgrid{grid-template-columns:1fr}.rstack{grid-template-rows:auto}.pair{grid-template-columns:1fr}.cols2{columns:1}}
@@ -108,15 +112,29 @@ a{color:#111111}a:hover{color:#555555}
             <img src="integrated_photonics.jpg" alt="Ligentec SiN photonic chip, edge-coupled with optical fiber on the measurement stage" loading="lazy" width="1600" height="1000" style="aspect-ratio: 3 / 2; object-fit: cover; background: #05070c">
             <figcaption>Ligentec SiN chip, edge-coupled with optical fiber on the measurement stage.</figcaption>
           </figure>
-          <figure style="flex: 100 1 0">
-            <video id="aop-video" src="aop_ring_shg.mp4?v=2" poster="aop_ring_shg_poster.jpg?v=2" muted loop playsinline controls preload="metadata" width="1024" height="1024" aria-label="Second-harmonic light building up around a SiN microring during all-optical poling" style="aspect-ratio: 1 / 1; background: #000000"></video>
-            <figcaption>Second-harmonic light (~775 nm) building up around the ring during poling (0.5&times; speed).</figcaption>
+          <figure style="flex: 225 1 0">
+            <a href="aop_ring_shg_th.jpg" target="_blank" rel="noopener noreferrer" style="display: block"><img src="aop_ring_shg_th.jpg" alt="Optical microscope images of a SiN microring array with one ring boxed, and of that ring emitting second-harmonic (~775 nm) and third-harmonic (~517 nm) light" loading="lazy" width="2400" height="1066" style="aspect-ratio: 2400 / 1066; background: #000000"></a>
+            <figcaption>Optical microscope images: SiN microring array (left), and second-harmonic (~775 nm) and third-harmonic (~517 nm) emission from the boxed ring (right).</figcaption>
           </figure>
         </div>
-        <figure class="mfull">
-          <a href="aop_ring_shg_th.jpg" target="_blank" rel="noopener noreferrer" style="display: block"><img src="aop_ring_shg_th.jpg" alt="Optical microscope images of a SiN microring array with one ring boxed, and of that ring emitting second-harmonic (~775 nm) and third-harmonic (~517 nm) light" loading="lazy" width="2400" height="1066" style="width: 100%; height: auto; display: block; background: #000000"></a>
-          <figcaption>Optical microscope images: SiN microring array (left), and second-harmonic (~775 nm) and third-harmonic (~517 nm) emission from the boxed ring (right).</figcaption>
-        </figure>
+        <div class="mrow">
+          <figure style="flex: 1 1 0">
+            <video id="aop-video" src="aop_ring_shg.mp4?v=3" poster="aop_ring_shg_poster.jpg?v=2" muted loop playsinline controls preload="metadata" width="1024" height="1024" aria-label="Camera video: second-harmonic light building up around a SiN microring during all-optical poling" style="aspect-ratio: 1 / 1; background: #000000"></video>
+            <figcaption>Camera: second-harmonic light (~775 nm) building up during poling (0.5&times; speed).</figcaption>
+          </figure>
+          <figure style="flex: 1 1 0">
+            <video id="aop-anim" src="aop_mechanism.mp4?v=1" poster="aop_mechanism_poster.jpg?v=1" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the camera video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
+            <figcaption>Mechanism, synchronized with the camera video (schematic, not to scale).</figcaption>
+          </figure>
+        </div>
+        <ol class="steps" id="aop-steps">
+          <li data-t="0" class="on"><span class="n">1</span><span><b>Pump couples into the ring.</b> A CW pump (&omega;, 1550 nm) is coupled from the bus waveguide into a ring resonance and circulates around the ring.</span></li>
+          <li data-t="4"><span class="n">2</span><span><b>Seed and stationary beat.</b> A weak seed second harmonic (2&omega;, 775 nm) travels with the pump. Since k<sub>2&omega;</sub> = 2k<sub>&omega;</sub> + &Delta;k, the product (E<sub>&omega;</sub><sup>*</sup>)<sup>2</sup>E<sub>2&omega;</sub> does not oscillate in time: it forms a stationary pattern with period &Lambda; = 2&pi;/&Delta;k.</span></li>
+          <li data-t="10"><span class="n">3</span><span><b>Photogalvanic current.</b> Quantum interference between multiphoton absorption pathways at &omega; and 2&omega; drives a DC current j &prop; Re[(E<sub>&omega;</sub><sup>*</sup>)<sup>2</sup>E<sub>2&omega;</sub>] along the TE field, across the waveguide. Charges separate and are trapped, with the sign alternating every &Lambda;/2.</span></li>
+          <li data-t="16"><span class="n">4</span><span><b>Self-written &chi;<sup>(2)</sup> grating.</b> The space-charge field E<sub>dc</sub> breaks the inversion symmetry of SiN: &chi;<sup>(2)</sup><sub>eff</sub> = 3&chi;<sup>(3)</sup>E<sub>dc</sub>. Its period &Lambda; quasi-phase-matches SHG automatically, so the SH grows and drives a stronger current (positive feedback).</span></li>
+          <li data-t="24"><span class="n">5</span><span><b>Saturation.</b> Drift of photoexcited carriers in E<sub>dc</sub> (&sigma;E<sub>dc</sub>) balances the photogalvanic current, so E<sub>dc</sub>, &chi;<sup>(2)</sup><sub>eff</sub> and the SH level off.</span></li>
+        </ol>
+        <p class="muted" style="margin: -8px 0 0; font-size: 13px; line-height: 1.55">All five processes act at the same time; the steps highlight one at a time. The seed SH is exaggerated, and the SH and grating strength in the animation follow the measured camera signal. Click a step to jump to it.</p>
       </div>
     </section>
 
@@ -319,6 +337,37 @@ a{color:#111111}a:hover{color:#555555}
       else v.pause();
     });
   }, { threshold: 0.4 }).observe(v);
+})();
+(function () {
+  // Keep the mechanism animation frame-locked to the camera video and highlight the current step.
+  var v = document.getElementById('aop-video');
+  var a = document.getElementById('aop-anim');
+  var list = document.getElementById('aop-steps');
+  if (!v || !a || !list) return;
+  var items = Array.prototype.slice.call(list.querySelectorAll('li'));
+  var starts = items.map(function (li) { return parseFloat(li.getAttribute('data-t')); });
+  function sync(force) {
+    if (force || Math.abs(a.currentTime - v.currentTime) > 0.2) {
+      try { a.currentTime = v.currentTime; } catch (e) {}
+    }
+  }
+  function mark() {
+    var t = v.currentTime, k = 0;
+    for (var i = 0; i < starts.length; i++) if (t >= starts[i]) k = i;
+    items.forEach(function (li, i) { li.classList.toggle('on', i === k); });
+  }
+  v.addEventListener('play', function () { sync(true); var p = a.play(); if (p && p.catch) p.catch(function () {}); });
+  v.addEventListener('pause', function () { a.pause(); sync(true); });
+  v.addEventListener('seeked', function () { sync(true); mark(); });
+  v.addEventListener('ratechange', function () { a.playbackRate = v.playbackRate; });
+  v.addEventListener('timeupdate', function () { sync(false); mark(); });
+  a.addEventListener('click', function () { if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); });
+  items.forEach(function (li, i) {
+    li.addEventListener('click', function () {
+      v.currentTime = starts[i] + 0.05;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  });
 })();
 </script>
 </body>
