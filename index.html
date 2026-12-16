@@ -43,6 +43,15 @@ a{color:#111111}a:hover{color:#555555}
 .mrow img,.mrow video{width:100%;height:auto;display:block}
 .proj figcaption{font-size:13.5px;line-height:1.55;color:#666666}
 p,li{text-wrap:pretty}
+.pgroup{display:flex;flex-direction:column;gap:0;margin-top:8px}
+.pgroup h3{margin:0;padding-bottom:10px;border-bottom:1.5px solid #111111;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase}
+.plist{display:flex;flex-direction:column}
+.pub{display:flex;gap:16px;align-items:baseline;padding:18px 0}
+.pub+.pub{border-top:1px solid #e6e6e6}
+.pid{flex:0 0 40px;color:#888888;font-size:14px}
+.pbody{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px;font-size:15px;line-height:1.6}
+.ptitle{font-weight:600;font-size:16px;line-height:1.45}
+.pvenue{color:#555555}
 h1,h2,h3,figcaption{text-wrap:balance}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .steps li{display:flex;gap:12px;padding:8px 14px;border-left:3px solid #e6e6e6;color:#9a9a9a;font-size:14.5px;line-height:1.6;cursor:pointer;transition:color .35s,border-color .35s}
@@ -150,37 +159,37 @@ h1,h2,h3,figcaption{text-wrap:balance}
         <p class="muted" style="margin: 0; font-size: 14px">† equal contribution · * corresponding author · <a href="https://scholar.google.com/citations?hl=en&amp;user=6qIsO08AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Full list on Google Scholar</a></p>
       </div>
 
-      <h3 style="margin: 0; font-size: 16px">Journal Articles</h3>
+      <div class="pgroup">
+        <h3>Journal Articles</h3>
+        <div class="plist">
+          <article class="pub"><span class="pid">[J1]</span><div class="pbody">
+            <span class="ptitle">Cryogenic All-Optical Poling in SiN Microresonators</span>
+            <span><strong>D.&nbsp;Kim</strong>, S.&nbsp;Ahn, J.&nbsp;Im, G.&nbsp;Jeong, D.&nbsp;Nam<sup>*</sup></span>
+            <span class="pvenue">In preparation</span>
+          </div></article>
+          <article class="pub"><span class="pid">[J2]</span><div class="pbody">
+            <span class="ptitle">Ultrafast Optoelectronic Non-Volatile Memory Enabled by Defect-Mediated Charge Injection in van der Waals Heterostructures</span>
+            <span>J.&nbsp;Baek<sup>†</sup>, S.&nbsp;Park<sup>†</sup>, D.&nbsp;Seo<sup>†</sup>, H.&nbsp;Kim<sup>†</sup>, H.&nbsp;Ahn, J.&nbsp;Ha, J.&nbsp;Oh, Y.&nbsp;Choi, S.&nbsp;Lee, <strong>D.&nbsp;Kim</strong>, D.&nbsp;Nam, M.&nbsp;Flavin, B.&nbsp;Jang, H.&nbsp;Yoon, J.&nbsp;Lee, S.&nbsp;Oh<sup>*</sup>, Y.&nbsp;Song<sup>*</sup>, D.&nbsp;Kang<sup>*</sup></span>
+            <span class="pvenue"><em>Advanced Functional Materials</em> · In revision</span>
+          </div></article>
+          <article class="pub"><span class="pid">[J3]</span><div class="pbody">
+            <a class="ptitle" href="https://doi.org/10.1021/acs.nanolett.6c01893" target="_blank" rel="noopener noreferrer">Avalanche-Enhanced Infrared Photodetection via Interlayer Absorption in a WSe<sub>2</sub>/MoS<sub>2</sub> Heterostructure</a>
+            <span>B.&nbsp;Son<sup>†</sup>, H.&nbsp;Son<sup>†</sup>, Y.&nbsp;Kim, <strong>D.&nbsp;Kim</strong>, K.&nbsp;Kim, B.&nbsp;Jang, D.&nbsp;Kang<sup>*</sup>, D.&nbsp;Nam<sup>*</sup></span>
+            <span class="pvenue"><em>Nano Letters</em> · 2026 · <a href="https://doi.org/10.1021/acs.nanolett.6c01893" target="_blank" rel="noopener noreferrer">DOI: 10.1021/acs.nanolett.6c01893</a></span>
+          </div></article>
+        </div>
+      </div>
 
-      <article style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-        <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6">
-          <span class="muted" style="font-size: 13px">[J1] · In preparation</span>
-          <span style="font-weight: 600; font-size: 16px">Cryogenic All-Optical Poling in SiN Microresonators</span>
-          <span><strong>D. Kim</strong>, S. Ahn, J. Im, G. Jeong, D. Nam<sup>*</sup></span>
-          <span><em>In preparation</em></span>
+      <div class="pgroup">
+        <h3>Conference Presentations</h3>
+        <div class="plist">
+          <article class="pub"><span class="pid">[C1]</span><div class="pbody">
+            <span class="ptitle">SiN-Based Photonic Integrated Circuits for Scalable Quantum Computing</span>
+            <span><strong>D.&nbsp;Kim</strong>, S.&nbsp;Ahn, J.&nbsp;Im, D.&nbsp;Nam<sup>*</sup></span>
+            <span class="pvenue"><em>2026 Photonics Conference (PC 2026)</em>, Yeosu, Korea · Nov. 2026 · Oral</span>
+          </div></article>
         </div>
-      </article>
-      <hr class="rule">
-      <article style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-        <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6">
-          <span class="muted" style="font-size: 13px">[J2] · In revision</span>
-          <span style="font-weight: 600; font-size: 16px">Ultrafast Optoelectronic Non-Volatile Memory Enabled by Defect-Mediated Charge Injection in van der Waals Heterostructures</span>
-          <span>J. Baek<sup>†</sup>, S. Park<sup>†</sup>, D. Seo<sup>†</sup>, H. Kim<sup>†</sup>, H. Ahn, J. Ha, J. Oh, Y. Choi, S. Lee, <strong>D. Kim</strong>, D. Nam, M. Flavin, B. Jang, H. Yoon, J. Lee, S. Oh<sup>*</sup>, Y. Song<sup>*</sup>, D. Kang<sup>*</sup></span>
-          <span><em>Advanced Functional Materials</em> (in revision)</span>
-        </div>
-      </article>
-      <hr class="rule">
-      <article style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-        <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6">
-          <span class="muted" style="font-size: 13px">[J3] · 2026</span>
-          <a href="https://doi.org/10.1021/acs.nanolett.6c01893" target="_blank" rel="noopener noreferrer" style="font-weight: 600; font-size: 16px">Avalanche-Enhanced Infrared Photodetection via Interlayer Absorption in a WSe<sub>2</sub>/MoS<sub>2</sub> Heterostructure</a>
-          <span>B. Son<sup>†</sup>, H. Son<sup>†</sup>, Y. Kim, <strong>D. Kim</strong>, K. Kim, B. Jang, D. Kang<sup>*</sup>, D. Nam<sup>*</sup></span>
-          <span><em>Nano Letters</em> (2026) · <a href="https://doi.org/10.1021/acs.nanolett.6c01893" target="_blank" rel="noopener noreferrer">DOI: 10.1021/acs.nanolett.6c01893</a></span>
-        </div>
-      </article>
-
-      <h3 style="margin: 8px 0 0; font-size: 16px">Conference Presentations</h3>
-      <div class="row"><span class="muted" style="flex: 0 0 40px">[C1]</span><span class="body"><strong>D. Kim</strong>, S. Ahn, J. Im, D. Nam<sup>*</sup>, "SiN-Based Photonic Integrated Circuits for Scalable Quantum Computing," <em>2026 Photonics Conference (PC 2026)</em>, Yeosu, Korea (Nov. 2026) — oral.</span></div>
+      </div>
     </section><section id="experience" style="padding: 0 0 64px; display: flex; flex-direction: column; gap: 24px">
       <hr class="rule">
       <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 24px">
