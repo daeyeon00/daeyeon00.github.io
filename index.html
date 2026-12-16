@@ -142,7 +142,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
             <figcaption>Camera: SH light (~775 nm) building up during poling, 0.5&times; speed.</figcaption>
           </figure>
           <figure style="flex: 1 1 0">
-            <video id="aop-anim" src="aop_mechanism.mp4?v=1" poster="aop_mechanism_poster.jpg?v=1" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the camera video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
+            <video id="aop-anim" src="aop_mechanism.mp4?v=2" poster="aop_mechanism_poster.jpg?v=2" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the camera video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
             <div class="alegend" aria-hidden="true">
               <span><svg width="22" height="10" viewBox="0 0 22 10"><path d="M1 5 Q4 0 7 5 T13 5 T19 5" fill="none" stroke="#b32133" stroke-width="2"/></svg><span>&omega; pump</span></span>
               <span><svg width="22" height="10" viewBox="0 0 22 10"><path d="M1 5 Q2.5 0 4 5 T7 5 T10 5 T13 5 T16 5 T19 5" fill="none" stroke="#ff8c1a" stroke-width="2"/></svg><span>2&omega; SH</span></span>
@@ -155,13 +155,13 @@ h1,h2,h3,figcaption{text-wrap:balance}
           </figure>
         </div>
         <ol class="steps" id="aop-steps">
-          <li data-t="0" class="on"><span class="n">1</span><span><b>Pump couples into the ring.</b> A CW pump (&omega;, 1550 nm) is coupled from the bus waveguide into a ring resonance and circulates around the ring.</span></li>
-          <li data-t="4"><span class="n">2</span><span><b>Seed and stationary beat.</b> A weak seed second harmonic (2&omega;, 775 nm) travels with the pump. Since k<sub>2&omega;</sub> = 2k<sub>&omega;</sub> + &Delta;k, the product (E<sub>&omega;</sub><sup>*</sup>)<sup>2</sup>E<sub>2&omega;</sub> does not oscillate in time: it forms a stationary pattern with period &Lambda; = 2&pi;/&Delta;k.</span></li>
-          <li data-t="10"><span class="n">3</span><span><b>Photogalvanic current.</b> Quantum interference between multiphoton absorption pathways at &omega; and 2&omega; drives a DC current j &prop; Re[(E<sub>&omega;</sub><sup>*</sup>)<sup>2</sup>E<sub>2&omega;</sub>] along the TE field, across the waveguide. Charges separate and are trapped, with the sign alternating every &Lambda;/2.</span></li>
-          <li data-t="16"><span class="n">4</span><span><b>Self-written &chi;<sup>(2)</sup> grating.</b> The space-charge field E<sub>dc</sub> breaks the inversion symmetry of SiN: &chi;<sup>(2)</sup><sub>eff</sub> = 3&chi;<sup>(3)</sup>E<sub>dc</sub>. Its period &Lambda; quasi-phase-matches SHG automatically, so the SH grows and drives a stronger current (positive feedback).</span></li>
-          <li data-t="24"><span class="n">5</span><span><b>Saturation.</b> Drift of photoexcited carriers in E<sub>dc</sub> (&sigma;E<sub>dc</sub>) balances the photogalvanic current, so E<sub>dc</sub>, &chi;<sup>(2)</sup><sub>eff</sub> and the SH level off.</span></li>
+          <li data-t="0" class="on"><span class="n">1</span><span><b>Pump in.</b> A CW pump (&omega;, 1550 nm) couples into the ring and circulates.</span></li>
+          <li data-t="4"><span class="n">2</span><span><b>Stationary beat.</b> A weak seed SH (2&omega;) and the pump form a stationary pattern (E<sub>&omega;</sub><sup>*</sup>)<sup>2</sup>E<sub>2&omega;</sub> with period &Lambda; = 2&pi;/&Delta;k.</span></li>
+          <li data-t="10"><span class="n">3</span><span><b>Photogalvanic current.</b> &omega;&ndash;2&omega; interference drives a DC current across the waveguide; trapped charges alternate every &Lambda;/2.</span></li>
+          <li data-t="16"><span class="n">4</span><span><b>&chi;<sup>(2)</sup> grating.</b> E<sub>dc</sub> induces &chi;<sup>(2)</sup><sub>eff</sub> = 3&chi;<sup>(3)</sup>E<sub>dc</sub>, automatically quasi-phase-matched, so the SH grows (positive feedback).</span></li>
+          <li data-t="24"><span class="n">5</span><span><b>Saturation.</b> Carrier drift in E<sub>dc</sub> balances the current; E<sub>dc</sub> and the SH level off.</span></li>
         </ol>
-        <p class="muted" style="margin: -8px 0 0; font-size: 13px; line-height: 1.55">All five processes act at the same time; the steps highlight one at a time. The seed SH is exaggerated, and the SH and grating strength in the animation follow the measured camera signal. Click a step to jump to it.</p>
+        <p class="muted" style="margin: -8px 0 0; font-size: 13px; line-height: 1.55">Schematic, not to scale; all five steps act at once. SH and grating strength follow a fit to the camera signal. Click a step to jump to it.</p>
       </div>
     </section>
 
@@ -268,7 +268,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
           <div class="rbody" style="gap: 16px">
             <h3 style="margin: 0; font-size: 19px">PIC Design</h3>
             <div class="pair">
-              <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="sim_fdtd_ring_bus.png?v=2" alt="3D FDTD simulation, top view: light in a bus waveguide coupling into a 50 µm-radius SiN ring across a 600 nm gap" loading="lazy" width="2655" height="1012" class="fit"></figure>
+              <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="sim_fdtd_ring_bus.png?v=3" alt="3D FDTD simulation, top view: light in a bus waveguide coupling into a 50 µm-radius SiN ring across a 600 nm gap" loading="lazy" width="2802" height="1312" class="fit"></figure>
               <figure class="frame" style="aspect-ratio: 1700 / 796"><img src="pic_design.png" alt="GDS layout of a SiN photonic integrated circuit for tape-out" loading="lazy" width="1700" height="796" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
@@ -285,8 +285,10 @@ h1,h2,h3,figcaption{text-wrap:balance}
               <figure class="frame" style="aspect-ratio: 3 / 2"><img src="nonlinear_photonics.jpg" alt="Optical spectrum of four-wave-mixing comb lines around a 1550 nm pump" loading="lazy" width="2148" height="1343" class="fit"></figure>
             </div>
             <ul class="cols2" style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8">
-              <li>Cryogenic optical measurement</li>
-              <li>Frequency comb, critical coupling</li>
+              <li>Fiber-to-chip coupling, free-space optics</li>
+              <li>Transmission spectroscopy: Q factor, critical coupling</li>
+              <li>SHG/THG, four-wave mixing, frequency combs, Raman lasing</li>
+              <li>Shot-noise measurement</li>
             </ul>
           </div>
         </article>
