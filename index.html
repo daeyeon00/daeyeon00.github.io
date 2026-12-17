@@ -139,11 +139,11 @@ h1,h2,h3,figcaption{text-wrap:balance}
         </figure>
         <div class="mrow">
           <figure style="flex: 1 1 0">
-            <video id="aop-video" src="aop_ring_shg.mp4?v=3" poster="aop_ring_shg_poster.jpg?v=2" muted loop playsinline controls preload="metadata" width="1024" height="1024" aria-label="Camera video: second-harmonic light building up around a SiN microring during all-optical poling" style="aspect-ratio: 1 / 1; background: #000000"></video>
-            <figcaption>Camera: SH light (~775 nm) building up during poling, 0.5&times; speed.</figcaption>
+            <video id="aop-video" src="aop_ring_shg.mp4?v=3" poster="aop_ring_shg_poster.jpg?v=2" muted loop playsinline controls preload="metadata" width="1024" height="1024" aria-label="Optical microscope video: second-harmonic light building up around a SiN microring during all-optical poling" style="aspect-ratio: 1 / 1; background: #000000"></video>
+            <figcaption>Optical microscope video: SH light (~775 nm) building up during poling, 0.5&times; speed.</figcaption>
           </figure>
           <figure style="flex: 1 1 0">
-            <video id="aop-anim" src="aop_mechanism.mp4?v=3" poster="aop_mechanism_poster.jpg?v=3" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the camera video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
+            <video id="aop-anim" src="aop_mechanism.mp4?v=4" poster="aop_mechanism_poster.jpg?v=4" muted loop playsinline preload="metadata" width="1024" height="1024" aria-label="Animation of the all-optical poling mechanism, synchronized with the microscope video" style="aspect-ratio: 1 / 1; background: #ffffff; border: 1px solid #e6e6e6; box-sizing: border-box; cursor: pointer"></video>
             <div class="alegend" aria-hidden="true">
               <span><svg width="22" height="10" viewBox="0 0 22 10"><path d="M1 5 Q4 0 7 5 T13 5 T19 5" fill="none" stroke="#b32133" stroke-width="2"/></svg><span>&omega; pump</span></span>
               <span><svg width="22" height="10" viewBox="0 0 22 10"><path d="M1 5 Q2.5 0 4 5 T7 5 T10 5 T13 5 T16 5 T19 5" fill="none" stroke="#ff8c1a" stroke-width="2"/></svg><span>2&omega; SH</span></span>
@@ -152,7 +152,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
               <span><svg width="26" height="12" viewBox="0 0 26 12"><circle cx="6" cy="6" r="5" fill="#293345"/><path d="M3.5 6H8.5M6 3.5V8.5" stroke="#fff" stroke-width="1.4"/><circle cx="19" cy="6" r="5" fill="#fff" stroke="#293345" stroke-width="1.2"/><path d="M16.5 6H21.5" stroke="#293345" stroke-width="1.4"/></svg><span>trapped charge</span></span>
               <span><svg width="22" height="12" viewBox="0 0 22 12"><rect width="11" height="12" fill="#3d6be0" fill-opacity=".45"/><rect x="11" width="11" height="12" fill="#8c5cf5" fill-opacity=".45"/></svg><span><i class="chi">&chi;</i><sup>(2)</sup><sub>eff</sub> grating</span></span>
             </div>
-            <figcaption>Mechanism, synchronized with the camera (schematic, not to scale).</figcaption>
+            <figcaption>Mechanism, synchronized with the microscope video (schematic, not to scale).</figcaption>
           </figure>
         </div>
         <ol class="steps" id="aop-steps">
@@ -162,7 +162,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
           <li data-t="16"><span class="n">4</span><span><b><i class="chi">&chi;</i><sup>(2)</sup> grating.</b> E<sub>dc</sub> induces <i class="chi">&chi;</i><sup>(2)</sup><sub>eff</sub> = 3<i class="chi">&chi;</i><sup>(3)</sup>E<sub>dc</sub>, automatically quasi-phase-matched, so the SH grows (positive feedback).</span></li>
           <li data-t="24"><span class="n">5</span><span><b>Saturation.</b> Carrier drift in E<sub>dc</sub> balances the current; E<sub>dc</sub> and the SH level off.</span></li>
         </ol>
-        <p class="muted" style="margin: -8px 0 0; font-size: 13px; line-height: 1.55">Schematic, not to scale; all five steps act at once. SH and grating strength follow a fit to the camera signal. Click a step to jump to it.</p>
+        <p class="muted" style="margin: -8px 0 0; font-size: 13px; line-height: 1.55">Schematic, not to scale; all five steps act at once. SH and grating strength follow a fit to the measured SH signal. Click a step to jump to it.</p>
       </div>
     </section>
 
@@ -372,7 +372,7 @@ h1,h2,h3,figcaption{text-wrap:balance}
   }, { threshold: 0.4 }).observe(v);
 })();
 (function () {
-  // Keep the mechanism animation frame-locked to the camera video and highlight the current step.
+  // Keep the mechanism animation frame-locked to the microscope video and highlight the current step.
   var v = document.getElementById('aop-video');
   var a = document.getElementById('aop-anim');
   var list = document.getElementById('aop-steps');
